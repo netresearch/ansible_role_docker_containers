@@ -158,7 +158,7 @@ netresearch_docker_containers:
       - name: "traefik-network"
 
   - name: raybeam
-    image: ghcr.io/netresearch/raybeam:latest
+    image: ghcr.io/lufox-digital/raybeam:latest
     login: # This will log into the GitHub Container Registry
       registry: "ghcr.io"
       username: "yourusername"
